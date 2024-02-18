@@ -15,8 +15,9 @@ main (Project Runner)
         * Categorical / Continuous - there is also sub-category (like we did in assigment-1).
       <Report only, maybe in Presentation very briefly>
     * Explore the data - # of features, # of entries/rows, ... other high-level statistics.
-        * # of features
-        * # of entries
+        * Num of features
+        * Num of entries
+        * Head, tail or other Pandas pretty-print utilities.
         * Range or years ... or similar
         * Target Variable & Descriptive Variables.
         * Statistical summarizes:
