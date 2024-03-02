@@ -8,6 +8,13 @@ We can do the following
 
 # Suggestion 2 - Interactive Map for Car Accident Crashes Injuries Hotspots
 Since we are dealing with Chicago city, we can show timeline (or no timeline) based map to show interactive
+Map should be with two factors:
+1. Injury severity - Are the car crashes at this location deadly or not?
+Will be presented using 3 colors:
+    * Red - For deadly injuries.
+    * Yellow - For medium injuries.
+    * Green - Light or no injuries.
+2. Injury altitude - Are there a lot of injuries here? or very few? The more accidents, the bigger the hotspot (circle style).
 
 
 # Suggestion 3 - FFT - To show trends over a year.
