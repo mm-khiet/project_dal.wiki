@@ -15,7 +15,7 @@ Will be presented using 3 colors:
     * Yellow - For medium injuries.
     * Green - Light or no injuries.
 2. Injury altitude - Are there a lot of injuries here? or very few? The more accidents, the bigger the hotspot (circle style).
-
+**Before Starting working on this item, make sure the relevant data is available, especially location/time related details.**
 
 # Suggestion 3 - FFT - To show trends over a year.
 Fourier Transforms can help to detect, by frequency isolation, the trends.
