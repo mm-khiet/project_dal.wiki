@@ -23,3 +23,12 @@ For example, over 1 year, we might see high accidents in holidays times.
 Or on weekly basis on Friday more than Thursday..
 Need to detect the patterns.
 
+
+# Suggestion 4 - Use advanced Models to solve the problem (from other academic work)
+Verify with other research work, that our results are aligned.
+This can be done in several ways:
+1. Apply same techniques other researches did in our datasets.
+2. Explore other academic articles work, and upgrade out dataset & research.
+
+
+
